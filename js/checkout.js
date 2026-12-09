@@ -12,7 +12,7 @@ function formatPrice(price) {
           String(price).replace(/[^0-9.]/g, '')
         ) || 0;
 
-  return `$${value.toLocaleString('en-US')} JMD`;
+  return `$${value.toLocaleString('en-US')} USD`;
 }
 
 
