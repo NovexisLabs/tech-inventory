@@ -73,7 +73,7 @@ function formatPrice(price){
     parsePrice(price);
 
 
-  return `$${value.toLocaleString('en-US')} JMD`;
+  return `$${value.toLocaleString('en-US')} USD`;
 }
 
 
