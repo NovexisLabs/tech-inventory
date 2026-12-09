@@ -221,7 +221,7 @@ async function renderOverview(){
 
                     <div>
                       <strong>
-                        $${Number(order.total || 0).toLocaleString('en-US')} JMD
+                        $${Number(order.total || 0).toLocaleString('en-US')} USD
                       </strong>
 
                       <small class="${getStatusClass(order.status)}">
@@ -431,7 +431,7 @@ async function renderOrders(){
 
         <strong>
           Total:
-          <span>$${o.total} JMD</span>
+          <span>$${o.total} USD</span>
         </strong>
 
         <button
@@ -543,7 +543,7 @@ async function renderProducts(){
 
                 <p style="margin:4px 0">
                   <strong>Price:</strong>
-                  $${product.price} JMD
+                  $${product.price} USD
                 </p>
 
                 <p style="margin:4px 0">
